@@ -126,7 +126,7 @@ export function AboutApp() {
                     {activeTab === 'credits' && (
                         <div style={{ fontSize: '13px', lineHeight: '1.6', color: 'var(--text-secondary, #aaaabb)' }}>
                             <p style={{ margin: '0 0 16px' }}>
-                                Developed and conceptualized under active engineering pipelines.
+                                Developed and conceptualized by idontcodddde.
                             </p>
                             <div style={{
                                 padding: '16px',

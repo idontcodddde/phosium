@@ -16,8 +16,8 @@
     "dependencies": {
         "@mercuryworkshop/bare-mux": "2.1.9",
         "@mercuryworkshop/epoxy-tls": "2.1.19-1",
-        "@mercuryworkshop/scramjet": "2.0.67-alpha.2",
-        "@mercuryworkshop/scramjet-controller": "0.0.14",
+        "@mercuryworkshop/scramjet": "2.1.0",
+        "@mercuryworkshop/scramjet-controller": "0.1.0",
         "@repo/os-shell": "workspace:*",
         "@repo/proxy": "workspace:*",
         "@repo/utils": "workspace:*",

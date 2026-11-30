@@ -175,11 +175,11 @@ importers:
         specifier: 2.1.19-1
         version: 2.1.19-1
       '@mercuryworkshop/scramjet':
-        specifier: 2.0.67-alpha.2
-        version: 2.0.67-alpha.2
+        specifier: 2.1.0
+        version: 2.1.0
       '@mercuryworkshop/scramjet-controller':
-        specifier: 0.0.14
-        version: 0.0.14(@mercuryworkshop/scramjet@2.0.67-alpha.2)
+        specifier: 0.1.0
+        version: 0.1.0(@mercuryworkshop/scramjet@2.1.0)
       '@repo/os-shell':
         specifier: workspace:*
         version: link:../../packages/os-shell
@@ -282,8 +282,8 @@ importers:
         specifier: 1.0.2
         version: 1.0.2
       '@mercuryworkshop/scramjet':
-        specifier: 2.0.67-alpha.2
-        version: 2.0.67-alpha.2
+        specifier: 2.1.0
+        version: 2.1.0
       '@mercuryworkshop/wisp-js':
         specifier: ^0.5.0
         version: 0.5.0
@@ -539,13 +539,13 @@ packages:
   '@mercuryworkshop/proxy-transports@1.0.2':
     resolution: {integrity: sha512-zgD+JMYNSx8LxVLWwGPPVnoDHjoh1GqqwUJIjhIwCwhy+Z7g+MhmiTJvCcRPAo7qXXbqJwIrpBJduRSOrjMV7g==}
 
-  '@mercuryworkshop/scramjet-controller@0.0.14':
-    resolution: {integrity: sha512-0Sfn0xcUM69h6pIaPmntwFYcAOLyNzGPE6AQSMwrakYUFhJNLbEYWMa4actp6w3jVnwpQ9suggOO1bKrX5zioA==}
+  '@mercuryworkshop/scramjet-controller@0.1.0':
+    resolution: {integrity: sha512-okVNrzkazV1sgF49jPAlE08lAvd9cegj/1dQoomkvulaooTD/fy7I1V6II6qhbvWU64OOE787k9G6cxxadH4jg==}
     peerDependencies:
       '@mercuryworkshop/scramjet': '*'
 
-  '@mercuryworkshop/scramjet@2.0.67-alpha.2':
-    resolution: {integrity: sha512-E/vmwQTqIoYmPLDb76t8Nv7O9kUdv8C6mRejdsT8APk5vBUYyIMI6CO0gyUVRX77Fc/NyoopfZNSaJ4qufJEww==}
+  '@mercuryworkshop/scramjet@2.1.0':
+    resolution: {integrity: sha512-z2d0Lfak0KnuTKVJLBeAWuvW8DWXOwvGCwlBYoIwacVbSeNwoQcU06vRtY/ke1gbUtiRkhCT6VOL/cc8M1Yo3w==}
 
   '@mercuryworkshop/wisp-js@0.5.0':
     resolution: {integrity: sha512-YIPnONZdMYRXLdttL/zQM2PwjHQw3LfNPWTP54Lqhehs79lcORY8rwv5j7bGnuz9S31rZIh1OEzldubE9dtnoA==}
@@ -1749,6 +1749,11 @@ packages:
     engines: {node: '>=10'}
     hasBin: true
 
+  semver@7.8.6:
+    resolution: {integrity: sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==}
+    engines: {node: '>=10'}
+    hasBin: true
+
   send@0.19.2:
     resolution: {integrity: sha512-VMbMxbDeehAxpOtWJXlcUS5E8iXh6QmN+BkRX1GARS3wRaXEEgzCcB10gTQazO42tpNIya8xIyNx8fll1OFPrg==}
     engines: {node: '>= 0.8.0'}
@@ -2145,13 +2150,14 @@ snapshots:
 
   '@mercuryworkshop/proxy-transports@1.0.2': {}
 
-  '@mercuryworkshop/scramjet-controller@0.0.14(@mercuryworkshop/scramjet@2.0.67-alpha.2)':
+  '@mercuryworkshop/scramjet-controller@0.1.0(@mercuryworkshop/scramjet@2.1.0)':
     dependencies:
       '@fastify/deepmerge': 3.2.2
       '@mercuryworkshop/proxy-transports': 1.0.2
-      '@mercuryworkshop/scramjet': 2.0.67-alpha.2
+      '@mercuryworkshop/scramjet': 2.1.0
+      semver: 7.8.6
 
-  '@mercuryworkshop/scramjet@2.0.67-alpha.2':
+  '@mercuryworkshop/scramjet@2.1.0':
     dependencies:
       '@mercuryworkshop/proxy-transports': 1.0.2
       dom-serializer: 2.0.0
@@ -3176,6 +3182,8 @@ snapshots:
   semver@7.5.3:
     dependencies:
       lru-cache: 6.0.0
+
+  semver@7.8.6: {}
 
   send@0.19.2:
     dependencies:

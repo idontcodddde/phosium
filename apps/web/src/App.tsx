@@ -3,7 +3,8 @@ import type { CSSProperties } from "react";
 import type { BareMuxConnection } from "@mercuryworkshop/bare-mux";
 import { defaultConfigDev } from "@mercuryworkshop/scramjet";
 import type { ScramjetFlags } from "@mercuryworkshop/scramjet";
-import { config as defaultControllerConfig, Controller } from "@mercuryworkshop/scramjet-controller";
+import { Controller } from "@mercuryworkshop/scramjet-controller";
+import { createScramjetControllerConfig } from "./lib/proxy/scramjetControllerConfig";
 import { Desktop, PhosiumIcon } from "@repo/os-shell";
 import type { WindowState } from "@repo/os-shell";
 import { proxyManager } from "@repo/proxy";
@@ -484,13 +485,7 @@ export default function App() {
             scramjetController = new Controller({
               serviceworker: serviceWorker,
               transport: workerTransport,
-              config: {
-                ...defaultControllerConfig,
-                prefix: "/service/",
-                scramjetPath: "/scramjet/scramjet.js",
-                injectPath: "/controller/controller.inject.js",
-                wasmPath: "/scramjet/scramjet.wasm",
-              },
+              config: createScramjetControllerConfig(),
               scramjetConfig: {
                 ...defaultConfigDev,
                 flags: { ...scramjetFlagsRef.current },
